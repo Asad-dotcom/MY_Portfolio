@@ -41,7 +41,7 @@ const Footer = () => {
                 <a href="#skills" className={`block transition-colors ${isDark ? 'text-slate-500 hover:text-white' : 'text-slate-400 hover:text-slate-900'}`}>Skills</a>
               </div>
               <div className="space-y-4">
-                <a href="https://portfolio-nine-chi-j0expmh80j.vercel.app" target="_blank" className={`block transition-colors ${isDark ? 'text-slate-500 hover:text-white' : 'text-slate-400 hover:text-slate-900'}`}>Portfolio</a>
+                <a href="https://my-portfolio-gold-two-19.vercel.app" target="_blank" rel="noopener noreferrer" className={`block transition-colors ${isDark ? 'text-slate-500 hover:text-white' : 'text-slate-400 hover:text-slate-900'}`}>Portfolio</a>
                 <a href="https://github.com/Asad-dotcom" target="_blank" className={`block transition-colors ${isDark ? 'text-slate-500 hover:text-white' : 'text-slate-400 hover:text-slate-900'}`}>GitHub</a>
                 <a href="https://linkedin.com/in/muhammad-asad-1bba8b395" target="_blank" className={`block transition-colors ${isDark ? 'text-slate-500 hover:text-white' : 'text-slate-400 hover:text-slate-900'}`}>LinkedIn</a>
               </div>

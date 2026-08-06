@@ -27,20 +27,19 @@ const Hero = () => {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-indigo-500"></span>
               </span>
-              Available for new roles
+              Available Immediately
             </div>
             <h1 className={`text-5xl md:text-7xl font-bold tracking-tight mb-6 leading-[1.1] ${isDark ? 'text-white' : 'text-slate-900'}`}>
               Full Stack <br />
               <span className={`bg-gradient-to-r bg-clip-text text-transparent ${
                 isDark ? 'from-indigo-400 via-purple-400 to-cyan-400' : 'from-indigo-600 via-purple-600 to-cyan-600'
               }`}>
-                Developer
+                Developer & AI Enthusiast
               </span>
             </h1>
             <p className={`text-lg mb-10 max-w-2xl leading-relaxed ${isDark ? 'text-slate-400' : 'text-slate-600'}`}>
-              Hi, I'm <span className={`font-medium ${isDark ? 'text-white' : 'text-slate-900'}`}>Muhammad Asad</span>. Motivated Full Stack Developer 
-              and 8th-semester BSCS student with hands-on experience building responsive, scalable web applications. 
-              Proficient from crafting polished frontends with React and Vue.js to designing robust backends with Node.js and PostgreSQL.
+              Hi, I'm <span className={`font-medium ${isDark ? 'text-white' : 'text-slate-900'}`}>Muhammad Asad</span>. Full Stack Developer 
+              and BSCS graduate with hands-on experience building responsive, scalable web applications end-to-end — from polished frontends with React, Vue.js, and Next.js to robust backends with Node.js, Express, and PostgreSQL. Actively expanding into AI/ML engineering, including LangChain, RAG pipelines, and vector database integrations.
             </p>
             <div className="flex flex-wrap justify-center md:justify-start gap-4">
               <a href="#projects" className="bg-indigo-600 hover:bg-indigo-500 text-white px-8 py-4 rounded-2xl font-bold shadow-lg shadow-indigo-500/20 transition-all hover:scale-105 active:scale-95">
@@ -68,7 +67,7 @@ const Hero = () => {
             }`}>
               <a href="https://github.com/Asad-dotcom" target="_blank" rel="noopener noreferrer" className={`transition-colors ${isDark ? 'hover:text-white' : 'hover:text-indigo-600'}`}>GitHub</a>
               <a href="https://linkedin.com/in/muhammad-asad-1bba8b395" target="_blank" rel="noopener noreferrer" className={`transition-colors ${isDark ? 'hover:text-white' : 'hover:text-indigo-600'}`}>LinkedIn</a>
-              <a href="https://portfolio-nine-chi-j0expmh80j.vercel.app" target="_blank" rel="noopener noreferrer" className={`transition-colors ${isDark ? 'hover:text-white' : 'hover:text-indigo-600'}`}>Portfolio</a>
+              <a href="https://my-portfolio-gold-two-19.vercel.app" target="_blank" rel="noopener noreferrer" className={`transition-colors ${isDark ? 'hover:text-white' : 'hover:text-indigo-600'}`}>Portfolio</a>
             </div>
         </motion.div>
 
@@ -105,8 +104,8 @@ const Hero = () => {
                 isDark ? 'bg-slate-900/80 border-white/10' : 'bg-white/80 border-slate-200'
               }`}
             >
-               <p className={`text-xs mb-1 ${isDark ? 'text-slate-500' : 'text-slate-400'}`}>Experience</p>
-               <p className={`text-lg font-bold ${isDark ? 'text-white' : 'text-slate-900'}`}>Student / Trainee</p>
+               <p className={`text-xs mb-1 ${isDark ? 'text-slate-500' : 'text-slate-400'}`}>Status</p>
+               <p className={`text-lg font-bold ${isDark ? 'text-white' : 'text-slate-900'}`}>BSCS Graduate</p>
             </motion.div>
             <motion.div 
               animate={{ y: [0, 10, 0] }}
@@ -115,8 +114,8 @@ const Hero = () => {
                 isDark ? 'bg-slate-900/80 border-white/10' : 'bg-white/80 border-slate-200'
               }`}
             >
-               <p className={`text-xs mb-1 ${isDark ? 'text-slate-500' : 'text-slate-400'}`}>Focus</p>
-               <p className={`text-lg font-bold ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>Full Stack</p>
+               <p className={`text-xs mb-1 ${isDark ? 'text-slate-500' : 'text-slate-400'}`}>Specialization</p>
+               <p className={`text-lg font-bold ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>Next.js & AI</p>
             </motion.div>
           </motion.div>
         </div>

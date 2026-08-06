@@ -24,13 +24,13 @@ const Header = () => {
           <a href="#projects" className={`transition-colors cursor-pointer ${isDark ? 'text-slate-400 hover:text-white' : 'text-slate-500 hover:text-slate-900'}`}>Projects</a>
           <a href="#skills" className={`transition-colors cursor-pointer ${isDark ? 'text-slate-400 hover:text-white' : 'text-slate-500 hover:text-slate-900'}`}>Skills</a>
           <ThemeToggle />
-          <button className={`px-5 py-2 rounded-xl font-medium transition-all ${
+          <a href="/Muhammad_Asad_CV.pdf" download className={`px-5 py-2 rounded-xl font-medium transition-all ${
             isDark 
               ? 'bg-indigo-600/10 hover:bg-indigo-600/20 border border-indigo-500/20 text-indigo-400' 
               : 'bg-indigo-600/10 hover:bg-indigo-600/20 border border-indigo-500/30 text-indigo-600'
           }`}>
             Resume
-          </button>
+          </a>
         </div>
         {/* Mobile: just the toggle */}
         <div className="flex md:hidden items-center gap-4">

@@ -9,22 +9,22 @@ const Skills = () => {
   const skillCategories = [
     {
       title: 'Frontend',
-      skills: ['React.js', 'Vue.js (Quasar)', 'Next.js', 'TypeScript', 'Tailwind CSS', 'HTML5', 'CSS3', 'JavaScript'],
+      skills: ['React.js', 'Vue.js (Quasar)', 'Next.js App Router', 'Server Actions & SSR', 'TypeScript', 'Tailwind CSS', 'HTML5', 'JavaScript ES6+'],
       icon: '🎨'
     },
     {
       title: 'Backend & DB',
-      skills: ['Node.js', 'RESTful API', 'PostgreSQL', 'MySQL', 'MongoDB', 'Prisma ORM'],
+      skills: ['Node.js', 'Express.js', 'RESTful API Design', 'PostgreSQL', 'MySQL', 'MongoDB', 'Prisma ORM'],
       icon: '⚙️'
     },
     {
-      title: 'AI & Tools',
-      skills: ['Vercel AI SDK', 'Google Gemini API', 'LangChain', 'Git', 'GitHub', 'Vercel', 'Agile / Scrum'],
+      title: 'DevOps & Tools',
+      skills: ['Git', 'GitHub', 'Vercel', 'Docker (learning)', 'Postman', 'LangChain & RAG'],
       icon: '🛠️'
     },
     {
-      title: 'Fundamentals',
-      skills: ['C', 'C++', 'OOP', 'Data Structures', 'Algorithms'],
+      title: 'Languages & Core',
+      skills: ['C', 'C++', 'OOP (Encapsulation, Inheritance, Polymorphism)', 'Data Structures'],
       icon: '🧠'
     }
   ];

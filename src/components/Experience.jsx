@@ -8,26 +8,28 @@ const Experience = () => {
 
   const experiences = [
     {
-      role: 'Operations & Management Associate',
-      company: 'Family Business',
+      role: 'Freelance Full Stack Developer',
+      company: 'Freelance & Collaborative Projects',
       location: 'Lahore, Pakistan',
-      period: 'Oct 2025 – Apr 2026',
+      period: 'Aug 2026 – Present',
       points: [
-        'Supported day-to-day business operations including inventory tracking, vendor coordination, and staff scheduling',
-        'Digitised operational records and introduced structured reporting practices, improving decision-making efficiency',
-        'Acted as a cross-functional liaison, managing communications between suppliers, customers, and internal teams'
+        'Delivered full-stack web applications for freelance clients and collaborative, friend-led projects, owning the process from requirements gathering through deployment.',
+        'Built responsive, production-ready frontends with React, Vue.js, and Next.js, paired with Node.js/Express and PostgreSQL/MongoDB backends.',
+        'Independently managed end-to-end project lifecycles, including client communication, feature scoping, and iterative delivery under tight timelines.',
+        'Collaborated with peer developers on shared codebases, applying Git workflows, code reviews, and agile-style task coordination.'
       ],
       color: 'indigo'
     },
     {
-      role: 'Frontend Vue.js Developer — Trainee',
+      role: 'Frontend Vue.js Developer – Trainee',
       company: 'Developer Studio',
       location: 'Lahore, Pakistan',
       period: 'Jun 2025 – Sep 2025',
       points: [
-        'Mastered Vue.js component architecture, Pinia/Vuex state management, and Quasar Framework',
-        'Built and deployed a responsive e-commerce front-end prototype using Vue.js and Tailwind CSS',
-        'Collaborated on simulated agile team projects, strengthening version control workflows with Git'
+        'Mastered Vue.js component architecture, Pinia/Vuex state management, and Quasar Framework for cross-platform UI development.',
+        'Built and deployed a responsive e-commerce front-end prototype using Vue.js and Tailwind CSS with mobile-first design principles.',
+        'Integrated REST APIs with async/await, managing loading states, error boundaries, and optimistic UI updates.',
+        'Strengthened Git-based workflows via agile team simulations, code reviews, and iterative feature delivery.'
       ],
       color: 'cyan'
     }
